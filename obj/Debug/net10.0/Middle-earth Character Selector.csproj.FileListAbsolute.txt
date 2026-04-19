@@ -1,0 +1,14 @@
+C:\Users\mapetrov\source\repos\Middle-earth Character Selector\Middle-earth Character Selector\bin\Debug\net10.0\Middle-earth Character Selector.exe
+C:\Users\mapetrov\source\repos\Middle-earth Character Selector\Middle-earth Character Selector\bin\Debug\net10.0\Middle-earth Character Selector.deps.json
+C:\Users\mapetrov\source\repos\Middle-earth Character Selector\Middle-earth Character Selector\bin\Debug\net10.0\Middle-earth Character Selector.runtimeconfig.json
+C:\Users\mapetrov\source\repos\Middle-earth Character Selector\Middle-earth Character Selector\bin\Debug\net10.0\Middle-earth Character Selector.dll
+C:\Users\mapetrov\source\repos\Middle-earth Character Selector\Middle-earth Character Selector\bin\Debug\net10.0\Middle-earth Character Selector.pdb
+C:\Users\mapetrov\source\repos\Middle-earth Character Selector\Middle-earth Character Selector\obj\Debug\net10.0\Middle-earth Character Selector.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mapetrov\source\repos\Middle-earth Character Selector\Middle-earth Character Selector\obj\Debug\net10.0\Middle-earth Character Selector.AssemblyInfoInputs.cache
+C:\Users\mapetrov\source\repos\Middle-earth Character Selector\Middle-earth Character Selector\obj\Debug\net10.0\Middle-earth Character Selector.AssemblyInfo.cs
+C:\Users\mapetrov\source\repos\Middle-earth Character Selector\Middle-earth Character Selector\obj\Debug\net10.0\Middle-earth Character Selector.csproj.CoreCompileInputs.cache
+C:\Users\mapetrov\source\repos\Middle-earth Character Selector\Middle-earth Character Selector\obj\Debug\net10.0\Middle-earth Character Selector.dll
+C:\Users\mapetrov\source\repos\Middle-earth Character Selector\Middle-earth Character Selector\obj\Debug\net10.0\refint\Middle-earth Character Selector.dll
+C:\Users\mapetrov\source\repos\Middle-earth Character Selector\Middle-earth Character Selector\obj\Debug\net10.0\Middle-earth Character Selector.pdb
+C:\Users\mapetrov\source\repos\Middle-earth Character Selector\Middle-earth Character Selector\obj\Debug\net10.0\Middle-earth Character Selector.genruntimeconfig.cache
+C:\Users\mapetrov\source\repos\Middle-earth Character Selector\Middle-earth Character Selector\obj\Debug\net10.0\ref\Middle-earth Character Selector.dll
